@@ -31,7 +31,7 @@ Below you can find the commands recognized which you can use to advance. Note th
    `take apple` (correct)  
    `take house` (correct, but unsuccessful, because you can't carry it)  
    `take`(not correct, needs an argument)  
-
+* **_throw_** (also **_th_**): 
 * **_drop_** (also **_d_**): Drop an item from your inventory. You **need** to specify which item you want to drop, and you **need** to have it stored in your inventory.  
    Usage example:  i.e. having a pencil in your inventory  
    `drop pencil`  (correct)  
