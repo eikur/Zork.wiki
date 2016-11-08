@@ -13,11 +13,12 @@ Map here <<>>
 
 ## Gameplay + Useful commands
 In this game, time _does not advance_ until you input a command. You can take as much time as you need to consider the situation and decide what to do.  
-_However_, inputting a bad structured command does count. You have been warned.
+_However_, inputting a command with wrong syntax _does_ count. You have been warned.
 
-Below you can find the commands recognized which you can use to advance. Note that all of them have a shortcut and you can use them indistinctly:
+Below you can find the commands recognized which you can use to advance. Note that all of them have a shortcut and you can use any of them indistinctly. For the syntax example, however, only full commands are specified:
 * **_go_** (also **_g_**): Move your character around. You **need** to specify a direction (north / south / east / west) to know _where to go_. Also, consider that an exit must exist for you to move.  
-   Usage example:  
+   Syntax: `go <direction>`  
+   * Usage example:  
    `go north`  (correct)  
    `go outside` (correct usage, bad direction, will be unsuccessful )  
    `go`(not correct, needs an argument)
@@ -31,12 +32,15 @@ Below you can find the commands recognized which you can use to advance. Note th
    `take apple` (correct)  
    `take house` (correct, but unsuccessful, because you can't carry it)  
    `take`(not correct, needs an argument)  
-* **_throw_** (also **_th_**): 
 * **_drop_** (also **_d_**): Drop an item from your inventory. You **need** to specify which item you want to drop, and you **need** to have it stored in your inventory.  
    Usage example:  i.e. having a pencil in your inventory  
    `drop pencil`  (correct)  
    `drop rubber`  (correct, but unsuccessful)  
    `drop` (not correct, needs an argument)
+* **_throw_** (also **_th_**): Throw an item from your inventory at something. You **need** to specify which item you want to throw, and optionally the target.  
+   Syntax: `throw <object_name>` / `throw <object_name> at <target>`    
+   1. If no target is specified, the command is equivalent to drop: `throw pencil`  
+   2. If 
 * **_inventory_** (also **_i_**): Print your belongings. Useful to know what you are carrying around.
 * **_status_** (also **_s_**): Check how well (or bad) you are doing.
 * **_attack_** (also **_a_**): Attack something/somebody. You **need** to specify what/who to attack.  
