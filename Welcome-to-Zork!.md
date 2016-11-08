@@ -5,16 +5,18 @@ Hope you enjoy playing as much as I did creating it :)
 Jordi
 
 ## Theming
-You are a hunter 
-
+You wake up inside a closed room of what seems a castle. Your head hurts a lot, you probably were hit from behind and dragged here while inconscious.  
+You have to escape from the building.
 
 ## Map
 Map here <<>>
 
-## Gameplay + Useful commands
+## Gameplay
+### Time progression
 In this game, time _does not advance_ until you input a command. You can take as much time as you need to consider the situation and decide what to do.  
 _However_, inputting a command with wrong syntax _does_ count. You have been warned.
 
+### Commands
 Below you can find the commands recognized which you can use to advance. Note that all of them have a shortcut and you can use any of them indistinctly. For the syntax example, however, only full commands are specified:
 * **_go_** (also **_g_**): Move your character around. You **need** to specify a direction (north / south / east / west) to know _where to go_. Also, consider that an exit must exist for you to move.  
    * Syntax: `go <direction>`  
