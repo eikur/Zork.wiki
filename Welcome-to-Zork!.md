@@ -13,7 +13,8 @@ The objective of this game is <<>>
 Map here <<>>
 
 ## Gameplay + Useful commands
-In this game, time _does not advance_ until you input a command. You can take as much time as you need to consider the situation and decide what to do.
+In this game, time _does not advance_ until you input a command. You can take as much time as you need to consider the situation and decide what to do.  
+_However_, inputting a bad structured command does count. You have been warned.
 
 Below you can find the commands recognized which you can use to advance. Note that all of them have a shortcut and you can use them indistinctly:
 * **_go_** (also **_g_**): Move your character around. You **need** to specify a direction (north / south / east / west) to know _where to go_. Also, consider that an exit must exist for you to move.  
