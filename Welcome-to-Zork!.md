@@ -5,7 +5,8 @@ Hope you enjoy playing as much as I did creating it :)
 Jordi
 
 ## Theming
-The objective of this game is <<>>
+You are a hunter 
+
 
 ## Map
 Map here <<>>
@@ -38,6 +39,9 @@ Below you can find the commands recognized which you can use to advance. Note th
    `drop` (not correct, needs an argument)
 * **_inventory_** (also **_i_**): Print your belongings. Useful to know what you are carrying around.
 * **_status_** (also **_s_**): Check how well (or bad) you are doing.
-
-
+* **_attack_** (also **_a_**): Attack something/somebody. You **need** to specify what/who to attack.  
+   Usage example:  
+   `attack direwolf` (correct)  
+   `attack tree`(correct, but why would you want to attack the tree?)  
+   `attack`(not correct, missing target)
 
