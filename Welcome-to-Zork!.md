@@ -5,8 +5,7 @@ Hope you enjoy playing as much as I did creating it :)
 Jordi
 
 ## Theming
-You wake up inside a closed room of what seems a castle. Your head hurts a lot, you probably were hit from behind and dragged here while inconscious.  
-You have to escape from the building.
+
 
 ## Map
 Map here <<>>
