@@ -5,7 +5,9 @@ Hope you enjoy playing as much as I did creating it :)
 Jordi
 
 ## Theming
-
+You are a - novice - treasure hunter. You always hoped of obtaining some rare discoveries, but so far the only think you've done is spending your little income in worthless trips.  
+This time, however, maybe luck is in your side. You've come to an isolated countryside where technology hasn't arrived yet, to find a rare gem that once belonged to a ruthless beast, or so the stories tell.   
+And so, your next adventure begins...
 
 ## Map
 Map here <<>>
@@ -17,7 +19,7 @@ _However_, inputting a command with wrong syntax _does_ count. You have been war
 
 ### Commands
 Below you can find the commands recognized which you can use to advance. Note that all of them have a shortcut and you can use any of them indistinctly. For the syntax example, however, only full commands are specified:
-* **_go_** (also **_g_**): Move your character around. You **need** to specify a direction (north / south / east / west) to know _where to go_. Also, consider that an exit must exist for you to move.  
+* **_go_** (also **_g_**): Move your character around. You **need** to specify a direction (north / south / east / west / up / down) to know _where to go_. Also, consider that an exit must exist for you to move.  
    * Syntax: `go <direction>`  
    * Usage example:  
    `go north`  (correct)  
