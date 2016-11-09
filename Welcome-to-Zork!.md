@@ -47,6 +47,11 @@ Below you can find the commands recognized which you can use to advance. Note th
    * Usage example:  
    `throw pencil` is equivalent to `drop pencil`  
    `throw pencil at direwolf` throws an object at direwolf. Depending on the object and the target the results may vary.
+* **_use_** (also **_u_**): Use an item. You **need** to specify the item, and you can optionally specify the target.   
+   * Syntax: `use <item>` \ `use <item> with <target>`  
+   * Usage example:  
+   `use umbrella` Use the item, because it can be used by itself  
+   `use key with chest` Because the key by itself can't be used, and chests are usually opened with keys.
 * **_inventory_** (also **_i_**): List your belongings. Useful to know what you are carrying around.  
    * Syntax: `inventory`  
 * **_status_** (also **_s_**): Check how well (or bad) you are doing.
@@ -55,6 +60,7 @@ Below you can find the commands recognized which you can use to advance. Note th
    * Syntax: `attack <target>` \ `attack <target> with <item>`  
    * Usage example:  
    `attack direwolf` Attack direwolf with your bare hands - Use under your responsibility  
-   `attack direwolf with brick` Much better attack option :)
+   `attack direwolf with umbrella` Much better attack option :)
+
 
 
