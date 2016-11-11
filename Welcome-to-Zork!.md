@@ -44,11 +44,6 @@ Below you can find the commands recognized which you can use to advance. Note th
    `drop pencil`  (correct)  
    `drop rubber`  (correct, but unsuccessful)  
    `drop` (not correct, needs an argument)
-* **_throw_** (also **_th_**): Throw an item from your inventory at something. You **need** to specify which item you want to throw, and optionally the target.  
-   * Syntax: `throw <item>` / `throw <item> at <target>`    
-   * Usage example:  
-   `throw pencil` is equivalent to `drop pencil`  
-   `throw pencil at direwolf` throws an object at direwolf. Depending on the object and the target the results may vary.
 * **_use_** (also **_u_**): Use an item. You **need** to specify the item, and you can optionally specify the target.   
    * Syntax: `use <item>` \ `use <item> with <target>`  
    * Usage example:  
@@ -58,11 +53,15 @@ Below you can find the commands recognized which you can use to advance. Note th
    * Syntax: `inventory`  
 * **_status_** (also **_s_**): Check how well (or bad) you are doing.
    * Syntax: `status`  
-* **_attack_** (also **_a_**): Attack something/somebody, and you can use an item. You **need** to specify what/who to attack, and if you use an item, you should have it in your inventory.  
-   * Syntax: `attack <target>` \ `attack <target> with <item>`  
+* **_hit_** (also **_h_**): Hit something/somebody. You **need** to specify what/who to hit.  
+   * Syntax: `hit <target>`  
    * Usage example:  
-   `attack direwolf` Attack direwolf with your bare hands - Use under your responsibility  
-   `attack direwolf with umbrella` Much better attack option :)
+   `hit tree` You hit the tree. No idea why you would do that, but you can do it.
+* **_talk_** (also **_t_**): Talk to something/somebody. You **need** to specify the target.
+   * Syntax: `talk <target>`
+   * Usage Example:  
+   `talk rabbit` Good luck with that though!
+ 
 
 
 
