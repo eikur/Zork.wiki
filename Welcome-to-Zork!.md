@@ -37,17 +37,23 @@ Below you can find the commands recognized which you can use to advance. Note th
    `take apple` (correct)  
    `take house` (correct, but unsuccessful, because you can't carry it)  
    `take`(not correct, needs an argument)  
-* **_drop_** (also **_d_**): Drop an item from your inventory. You **need** to specify which item you want to drop, and you **need** to have it stored in your inventory.  
-   * Syntax: `drop <item>`  
-   * Usage example:  i.e. having a pencil in your inventory  
-   `drop pencil`  (correct)  
-   `drop rubber`  (correct, but unsuccessful)  
-   `drop` (not correct, needs an argument)
-* **_use_** (also **_u_**): Use an item. You **need** to specify the item, and you can optionally specify the target.   
-   * Syntax: `use <item>` \ `use <item> with <target>`  
+* **_drop_** (also **_d_**): Drop an item from your inventory. You **need** to specify which item you want to drop, and you **need** to have it stored in your inventory. By default you drop it to the floor, but you can also specify the destination.
+   * Syntax: `drop <item>`  / `drop <item> into <destination>
    * Usage example:  
-   `use umbrella` Use the item, because it can be used by itself  
-   `use key with chest` Because the key by itself can't be used, and chests are usually opened with keys.
+   `drop pencil`  Drop pencil to the floor  
+   `drop pencil into chest`  Drop pencil into the chest
+* **_use_** (also **_u_**): Use an item. You **need** to specify the item.   
+   * Syntax: `use <item>`  
+   * Usage example:  
+   `use umbrella` Use it so you don't get wet when it rains 
+* **_read_** (also **_r_**): Read a written note. You **need** to specify the note.   
+   * Syntax: `read <note_name>`
+   * Usage example:  
+   `read newspaper` And discover what happens around the world  
+* **_open_** (also **_o_**): Open closed items. You **need** to specify the closed item.  
+   * Syntax: `open <target>`
+   * Usage example:  
+   `open mailbox` It will be successful if and only if the trunk is closed
 * **_inventory_** (also **_i_**): List your belongings. Useful to know what you are carrying around.  
    * Syntax: `inventory`  
 * **_talk_** (also **_tk_**): Talk to something/somebody. You **need** to specify the target.
