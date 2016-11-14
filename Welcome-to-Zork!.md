@@ -54,9 +54,29 @@ Below you can find the commands recognized which you can use to advance. Note th
    * Syntax: `talk <target>`
    * Usage Example:  
    `talk rabbit` Good luck with that though!
-* **_duel_** (also **_x_**): Engage in an insult duel with somebody. You **need** to specify the target, AND you **need** to own a sword. It is a duel, after all!
+* **_duel_** (also **_x_**): Engage in an insult duel with somebody. You **need** to specify the target, AND you **need** to own a sword. It is a duel, after all! Since this is a big "Monkey Island" series easter egg, it has its own section.
    * Syntax: `duel <character>`
    * Usage Example:  
-   `duel jack` I heard he's tough!
+   `duel jack` Good luck against jack! I heard he's tough!
+
+## Dueling
+This is the only way of fighting in the game. It is a clear reference to _Monkey Island_ series, and it works in a similar fashion. This is a sword-insult fight like the good old days.
+To start a duel you need:  
+   * **An adversary** This one was easy
+   * **A sword** Go find one, caress it, duel with it flawlessly
+   * **Your wit** Be smarter than your rival!
+
+You will be able to duel as much times as you want the same adversary, until you win.  
+   * The duel will not be available anymore
+   * You will receive a duel prize!
+
+### Duel Flow
+* A duel is split into turns, and in each turn you can either be on the OFFENSE, or on the DEFFENSE.
+* Each turn either you win advantage, or you lose it to your oponent
+
+
+**Victory condition**: Get an advantage 3 times over your adversary.  
+**Defeat condition**: Your adversary gets an advantage 3 times. 
+
 
 
