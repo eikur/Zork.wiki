@@ -6,11 +6,16 @@ Jordi
 
 ## Theming
 You are a - novice - treasure hunter. You always hoped of obtaining some rare discoveries, but so far the only think you've done is spending your little income in worthless trips.  
-This time, however, maybe luck is in your side. You've come to an isolated countryside where technology hasn't arrived yet, to find a rare gem that once belonged to a ruthless beast, or so the stories tell.   
+This time, however, maybe luck is in your side. You've come to an isolated countryside where technology hasn't arrived yet, to find a rare gem that once belonged to a mythological beast, or so the stories tell.   
 And so, your next adventure begins...
 
 ## Map
-Map here <<>>
+This is the map of the game:
+![zork map no spoiler](https://github.com/eikur/Zork/blob/master/map_nospoiler.png)
+
+For a spoiler version click here: https://github.com/eikur/Zork/blob/master/map_spoiler.png
+
+**Warning!** It shows how to exit the _Forest maze_ part of the game!
 
 ## Gameplay
 ### Time progression
