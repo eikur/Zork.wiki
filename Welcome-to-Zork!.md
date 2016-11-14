@@ -46,7 +46,7 @@ Below you can find the commands recognized which you can use to advance. Note th
    * Syntax: `use <item>`  
    * Usage example:  
    `use umbrella` Use it so you don't get wet when it rains 
-* **_read_** (also **_r_**): Read a written note. You **need** to specify the note.   
+* **_read_** (also **_r_**): Read a written note. You **need** to specify the note, and you must have it in your _inventory_.   
    * Syntax: `read <note_name>`
    * Usage example:  
    `read newspaper` And discover what happens around the world  
