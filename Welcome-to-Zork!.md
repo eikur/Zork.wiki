@@ -62,18 +62,25 @@ Below you can find the commands recognized which you can use to advance. Note th
 ## Dueling
 This is the only way of fighting in the game. It is a clear reference to _Monkey Island_ series, and it works in a similar fashion. This is a sword-insult fight like the good old days.
 To start a duel you need:  
-   * **An adversary** This one was easy
-   * **A sword** Go find one, caress it, duel with it flawlessly
-   * **Your wit** Be smarter than your rival!
+   * **An adversary**: This one was easy
+   * **A sword**: Go find one, caress it, duel with it flawlessly
+   * **Your wit**: Be smarter than your rival!
 
 You will be able to duel as much times as you want the same adversary, until you win.  
    * The duel will not be available anymore
    * You will receive a duel prize!
 
 ### Duel Flow
-* A duel is split into turns, and in each turn you can either be on the OFFENSE, or on the DEFFENSE.
-* Each turn either you win advantage, or you lose it to your oponent
+A duel is split into turns:  
+   * You can either be on the _OFFENSE_, or on the _DEFENSE_  
+   * In each turn you either win advantage, or you lose it to your opponent.
 
+The way of getting the advantage depends if you have the initiative or not:  
+   * _OFFENSE_: You tell your adversary a creative insult that they don't know how to answer to.  
+   * _DEFFENSE_: You answer your adversary's _OFFENSE_ with the correct comeback.
+   Of course, there is reciprocity: your adversary can get advantage in the same way.
+
+**The one that gets the advantage gets the _OFFENSE_ for next turn, and the one that loses it the _DEFENSE_**
 
 **Victory condition**: Get an advantage 3 times over your adversary.  
 **Defeat condition**: Your adversary gets an advantage 3 times. 
