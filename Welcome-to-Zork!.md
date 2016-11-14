@@ -84,7 +84,8 @@ A duel is split into turns:
 The way of getting the advantage depends if you have the initiative or not:  
    * _OFFENSE_: You tell your adversary a creative insult that they don't know how to answer to.  
    * _DEFFENSE_: You answer your adversary's _OFFENSE_ with the correct comeback.
-   Of course, there is reciprocity: your adversary can get advantage in the same way.
+
+Of course, there is reciprocity: your adversary can get advantage in the same way.
 
 **The one that gets the advantage gets the _OFFENSE_ for next turn, and the one that loses it the _DEFENSE_**
 
