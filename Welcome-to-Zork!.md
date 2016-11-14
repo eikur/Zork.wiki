@@ -87,7 +87,9 @@ The way of getting the advantage depends if you have the initiative or not:
 
 Of course, there is reciprocity: your adversary can get advantage in the same way.
 
-**The one that gets the advantage gets the _OFFENSE_ for next turn, and the one that loses it the _DEFENSE_**
+**Key points**  
+   1. The one that gets the advantage gets the _OFFENSE_ for next turn, and the one that loses it the _DEFENSE_  
+   2. Nobody can repeat any insult, the list will grow thin during the duel. 
 
 **Victory condition**: Get an advantage 3 times over your adversary.  
 **Defeat condition**: Your adversary gets an advantage 3 times. 
