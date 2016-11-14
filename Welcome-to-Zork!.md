@@ -15,7 +15,6 @@ Map here <<>>
 ## Gameplay
 ### Time progression
 In this game, time _does not advance_ until you input a command. You can take as much time as you need to consider the situation and decide what to do.  
-_However_, inputting a command with wrong syntax _does_ count. You have been warned.
 
 ### Commands
 Below you can find the commands recognized which you can use to advance. Note that all of them have a shortcut and you can use any of them indistinctly. For the syntax example, however, only full commands are specified:
@@ -51,17 +50,13 @@ Below you can find the commands recognized which you can use to advance. Note th
    `use key with chest` Because the key by itself can't be used, and chests are usually opened with keys.
 * **_inventory_** (also **_i_**): List your belongings. Useful to know what you are carrying around.  
    * Syntax: `inventory`  
-* **_status_** (also **_s_**): Check how well (or bad) you are doing.
-   * Syntax: `status`  
-* **_hit_** (also **_h_**): Hit something/somebody. You **need** to specify what/who to hit.  
-   * Syntax: `hit <target>`  
-   * Usage example:  
-   `hit tree` You hit the tree. No idea why you would do that, but you can do it.
-* **_talk_** (also **_t_**): Talk to something/somebody. You **need** to specify the target.
+* **_talk_** (also **_tk_**): Talk to something/somebody. You **need** to specify the target.
    * Syntax: `talk <target>`
    * Usage Example:  
    `talk rabbit` Good luck with that though!
- 
-
+* **_duel_** (also **_x_**): Engage in an insult duel with somebody. You **need** to specify the target, AND you **need** to own a sword. It is a duel, after all!
+   * Syntax: `duel <character>`
+   * Usage Example:  
+   `duel jack` I heard he's tough!
 
 
