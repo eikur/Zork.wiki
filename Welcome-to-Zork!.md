@@ -61,7 +61,7 @@ Below you can find the commands recognized which you can use to advance. Note th
    `open mailbox` It will be successful if and only if the trunk is closed
 * **_inventory_** (also **_i_**): List your belongings. Useful to know what you are carrying around.  
    * Syntax: `inventory`  
-* **_talk_** (also **_tk_**): Talk to something/somebody. You **need** to specify the target.
+* **_talk_** (also **_k_**): Talk to something/somebody. You **need** to specify the target.
    * Syntax: `talk <target>`
    * Usage Example:  
    `talk rabbit` Good luck with that though!
